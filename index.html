@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বালাইশিমুল ইউনিয়ন - তথ্য ও পর্যটন কেন্দ্র</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                🏛️ আমাদের বলাইশিমুল
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" onclick="showSection('home')">হোম</a></li>
+                <li><a href="#" onclick="showSection('tourism')">পর্যটন</a></li>
+                <li><a href="#" onclick="showSection('culture')">ঐতিহ্য</a></li>
+                <li><a href="#" onclick="showSection('people')">গুণী মানুষ</a></li>
+                <li><a href="#" onclick="showSection('history')">ইতিহাস</a></li>
+                <li><a href="#" onclick="showSection('gallery')">গ্যালারি</a></li>
+                <li><a href="#" onclick="showSection('contact')">যোগাযোগ</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+        </div>
+    </nav>
+
+    <section class="hero" id="home-section">
+        <div class="hero-content">
+            <h1>স্বাগতম ৮ নং বলাইশিমুল ইউনিয়ন</h1>
+            <p>ঐতিহ্য, প্রকৃতি, সংস্কৃতি—সব একসাথে</p>
+            <div class="search-box">
+                <input type="text" placeholder="খুঁজুন... (পর্যটন, মানুষ, ঐতিহ্য)" id="searchInput" oninput="search()">
+                <span class="search-icon">🔍︎</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="quick-nav">
+        <div class="cards-grid">
+            <div class="card" onclick="showSection('tourism')">
+                <div class="card-icon">🌄</div>
+                <h3>পর্যটন স্থান</h3>
+                <p>ঘুরে দেখার মতো সুন্দর সব জায়গা</p>
+            </div>
+            <div class="card" onclick="showSection('culture')">
+                <div class="card-icon">🎭</div>
+                <h3>ঐতিহ্য ও সংস্কৃতি</h3>
+                <p>আমাদের প্রাচীন ঐতিহ্য ও সংস্কৃতি</p>
+            </div>
+            <div class="card" onclick="showSection('people')">
+                <div class="card-icon">👨‍🏫</div>
+                <h3>গুণী মানুষ</h3>
+                <p>বিখ্যাত ব্যক্তিত্ব ও তাদের অবদান</p>
+            </div>
+            <div class="card" onclick="showSection('history')">
+                <div class="card-icon">📜</div>
+                <h3>ইউনিয়ন ইতিহাস</h3>
+                <p>আমাদের গৌরবময় ইতিহাস জানুন</p>
+            </div>
+            <div class="card" onclick="showSection('gallery')">
+                <div class="card-icon">🖼️</div>
+                <h3>গ্যালারি</h3>
+                <p>গ্যালারি থেকে সকল ফটো দেখুন</p>
+            </div>
+            <div class="card" onclick="showSection('contact')">
+                <div class="card-icon">📬</div>
+                <h3>যোগাযোগ</h3>
+                <p>আমাদের সাথে যোগাযোগ করুন</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="tourism">
+        <h2 class="section-title">পর্যটন স্থান</h2>
+        <div class="places-grid">
+            
+            <div class="place-card">
+                <div class="place-image">🕌</div>
+                <div class="place-content">
+                    <h3>ঐতিহাসিক মসজিদ</h3>
+                    <p>প্রাচীন স্থাপত্যের নিদর্শন, শতবর্ষের ঐতিহ্য</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('মসজিদ_১', 'ঐতিহাসিক মসজিদের বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/2E7D32/fff?text=M1');"></div>
+                            <div class="sub-name">মসজিদের স্থাপত্য ১</div>
+                            <div class="sub-info">স্থাপিত: ১৮৮৫</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহাসিক মসজিদ - স্থাপত্য ১', 'ঐতিহাসিক মসজিদের বিস্তারিত তথ্য ১: এই স্থাপত্যটি মোগল আমলের প্রভাব বহন করে এবং এর নকশা অত্যন্ত আকর্ষণীয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('মসজিদ_২', 'ঐতিহাসিক মসজিদের বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/2E7D32/fff?text=M2');"></div>
+                            <div class="sub-name">মসজিদের প্রত্নতত্ত্ব ২</div>
+                            <div class="sub-info">সংস্কার: ১৯৯৫</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহাসিক মসজিদ - প্রত্নতত্ত্ব ২', 'ঐতিহাসিক মসজিদের বিস্তারিত তথ্য ২: প্রত্নতত্ত্ব বিভাগ কর্তৃক সংরক্ষিত এই অংশটি তার মৌলিকত্ব ধরে রেখেছে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('মসজিদ_৩', 'ঐতিহাসিক মসজিদের বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/2E7D32/fff?text=M3');"></div>
+                            <div class="sub-name">মসজিদের ইতিহাস ৩</div>
+                            <div class="sub-info">বিশেষ দিন: মেলা</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহাসিক মসজিদ - ইতিহাস ৩', 'ঐতিহাসিক মসজিদের বিস্তারিত তথ্য ৩: স্থানীয় ইতিহাসবিদদের মতে, এখানে প্রতি বছর একটি ধর্মীয় মেলা হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('মসজিদ_৪', 'ঐতিহাসিক মসজিদের বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/2E7D32/fff?text=M4');"></div>
+                            <div class="sub-name">মসজিদের মিহরাব ৪</div>
+                            <div class="sub-info">বিশেষত্ব: নকশা</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহাসিক মসজিদ - মিহরাব ৪', 'ঐতিহাসিক মসজিদের বিস্তারিত তথ্য ৪: মিহরাবের কারুকার্য বিশেষভাবে উল্লেখযোগ্য।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('মসজিদ_৫', 'ঐতিহাসিক মসজিদের বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/2E7D32/fff?text=M5');"></div>
+                            <div class="sub-name">মসজিদের মিনার ৫</div>
+                            <div class="sub-info">উচ্চতা: ৩০ ফুট</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহাসিক মসজিদ - মিনার ৫', 'ঐতিহাসিক মসজিদের বিস্তারিত তথ্য ৫: ৩০ ফুট উঁচু মিনারটি দূর থেকেও দেখা যায়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div class="place-image">🏞️</div>
+                <div class="place-content">
+                    <h3>নদীর ঘাট</h3>
+                    <p>প্রাকৃতিক সৌন্দর্যে ভরপুর, শান্ত পরিবেশ</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('নদীর_ঘাট_১', 'নদীর ঘাটের বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFA726/fff?text=N1');"></div>
+                            <div class="sub-name">সূর্যাস্তের দৃশ্য</div>
+                            <div class="sub-info">সময়: সন্ধ্যায়</div>
+                            <button class="btn btn-small" onclick="showModal('নদীর ঘাট - সূর্যাস্তের দৃশ্য', 'নদীর ঘাটের বিস্তারিত তথ্য ১: সূর্যাস্তের সময় এখানকার প্রাকৃতিক সৌন্দর্য মুগ্ধ করার মতো।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('নদীর_ঘাট_২', 'নদীর ঘাটের বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFA726/fff?text=N2');"></div>
+                            <div class="sub-name">মাছ ধরার স্থান</div>
+                            <div class="sub-info">উপলব্ধি: নৌকা ভ্রমণ</div>
+                            <button class="btn btn-small" onclick="showModal('নদীর ঘাট - মাছ ধরার স্থান', 'নদীর ঘাটের বিস্তারিত তথ্য ২: বর্ষাকালে এখানে মাছ ধরার উৎসব হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('নদীর_ঘাট_৩', 'নদীর ঘাটের বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFA726/fff?text=N3');"></div>
+                            <div class="sub-name">প্রাচীন বটবৃক্ষ</div>
+                            <div class="sub-info">ঐতিহ্য: বিশ্রামস্থল</div>
+                            <button class="btn btn-small" onclick="showModal('নদীর ঘাট - প্রাচীন বটবৃক্ষ', 'নদীর ঘাটের বিস্তারিত তথ্য ৩: ঘাটের পাশে বহু পুরোনো একটি বটগাছ আছে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('নদীর_ঘাট_৪', 'নদীর ঘাটের বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFA726/fff?text=N4');"></div>
+                            <div class="sub-name">নৌকা বাইচ</div>
+                            <div class="sub-info">সময়: বর্ষায়</div>
+                            <button class="btn btn-small" onclick="showModal('নদীর ঘাট - নৌকা বাইচ', 'নদীর ঘাটের বিস্তারিত তথ্য ৪: প্রতি বছর বর্ষাকালে নৌকা বাইচ প্রতিযোগিতার আয়োজন করা হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('নদীর_ঘাট_৫', 'নদীর ঘাটের বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFA726/fff?text=N5');"></div>
+                            <div class="sub-name">নদীর শান্ত রূপ</div>
+                            <div class="sub-info">পরিবেশ: শান্ত</div>
+                            <button class="btn btn-small" onclick="showModal('নদীর ঘাট - নদীর শান্ত রূপ', 'নদীর ঘাটের বিস্তারিত তথ্য ৫: শহুরে কোলাহল থেকে দূরে এক শান্ত পরিবেশ।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div class="place-image">🌾</div>
+                <div class="place-content">
+                    <h3>সবুজ ধানক্ষেত</h3>
+                    <p>গ্রামবাংলার অপরূপ সৌন্দর্য</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('ধানক্ষেত_১', 'সবুজ ধানক্ষেতের বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/8BC34A/fff?text=D1');"></div>
+                            <div class="sub-name">ধান কাটার দৃশ্য</div>
+                            <div class="sub-info">সময়: হেমন্ত</div>
+                            <button class="btn btn-small" onclick="showModal('সবুজ ধানক্ষেত - ধান কাটার দৃশ্য', 'সবুজ ধানক্ষেতের বিস্তারিত তথ্য ১: হেমন্তকালে ধান কাটার উৎসব দেখা যায়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('ধানক্ষেত_২', 'সবুজ ধানক্ষেতের বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/8BC34A/fff?text=D2');"></div>
+                            <div class="sub-name">ফসলের বৈচিত্র্য</div>
+                            <div class="sub-info">ফসল: আমন, আউশ</div>
+                            <button class="btn btn-small" onclick="showModal('সবুজ ধানক্ষেত - ফসলের বৈচিত্র্য', 'সবুজ ধানক্ষেতের বিস্তারিত তথ্য ২: এখানে আমন ও আউশ ধানের চাষ হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('ধানক্ষেত_৩', 'সবুজ ধানক্ষেতের বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/8BC34A/fff?text=D3');"></div>
+                            <div class="sub-name">কৃষকের জীবন</div>
+                            <div class="sub-info">উপলব্ধি: গ্রাম্য জীবন</div>
+                            <button class="btn btn-small" onclick="showModal('সবুজ ধানক্ষেত - কৃষকের জীবন', 'সবুজ ধানক্ষেতের বিস্তারিত তথ্য ৩: কৃষকের কঠিন পরিশ্রম এবং সরল জীবন।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('ধানক্ষেত_৪', 'সবুজ ধানক্ষেতের বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/8BC34A/fff?text=D4');"></div>
+                            <div class="sub-name">আঁকাবাঁকা মেঠো পথ</div>
+                            <div class="sub-info">পথ: মাটির রাস্তা</div>
+                            <button class="btn btn-small" onclick="showModal('সবুজ ধানক্ষেত - আঁকাবাঁকা মেঠো পথ', 'সবুজ ধানক্ষেতের বিস্তারিত তথ্য ৪: ক্ষেতের মাঝে হাঁটার জন্য আঁকাবাঁকা মাটির রাস্তা রয়েছে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('ধানক্ষেত_৫', 'সবুজ ধানক্ষেতের বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/8BC34A/fff?text=D5');"></div>
+                            <div class="sub-name">শিশির ভেজা সকাল</div>
+                            <div class="sub-info">সময়: শীতকাল</div>
+                            <button class="btn btn-small" onclick="showModal('সবুজ ধানক্ষেত - শিশির ভেজা সকাল', 'সবুজ ধানক্ষেতের বিস্তারিত তথ্য ৫: শীতকালে শিশির ভেজা সকালে এক অসাধারণ দৃশ্য তৈরি হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div class="place-image">🎪</div>
+                <div class="place-content">
+                    <h3>বার্ষিক মেলা</h3>
+                    <p>ঐতিহ্যবাহী মেলা ও উৎসব</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('মেলা_১', 'বার্ষিক মেলার বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/9C27B0/fff?text=Mela1');"></div>
+                            <div class="sub-name">নাগরদোলা</div>
+                            <div class="sub-info">উপকরণ: বাঁশ, দড়ি</div>
+                            <button class="btn btn-small" onclick="showModal('বার্ষিক মেলা - নাগরদোলা', 'বার্ষিক মেলার বিস্তারিত তথ্য ১: মেলায় ঐতিহ্যবাহী কাঠের নাগরদোলা অন্যতম আকর্ষণ।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('মেলা_২', 'বার্ষিক মেলার বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/9C27B0/fff?text=Mela2');"></div>
+                            <div class="sub-name">হস্তশিল্পের দোকান</div>
+                            <div class="sub-info">পণ্য: মাটির জিনিস</div>
+                            <button class="btn btn-small" onclick="showModal('বার্ষিক মেলা - হস্তশিল্পের দোকান', 'বার্ষিক মেলার বিস্তারিত তথ্য ২: স্থানীয় কারিগরদের তৈরি মাটির খেলনা ও গৃহস্থালী সামগ্রী পাওয়া যায়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('মেলা_৩', 'বার্ষিক মেলার বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/9C27B0/fff?text=Mela3');"></div>
+                            <div class="sub-name">যাত্রা পালা</div>
+                            <div class="sub-info">সময়: রাতে</div>
+                            <button class="btn btn-small" onclick="showModal('বার্ষিক মেলা - যাত্রা পালা', 'বার্ষিক মেলার বিস্তারিত তথ্য ৩: রাতের বেলায় ঐতিহ্যবাহী যাত্রা পালার আয়োজন করা হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('মেলা_৪', 'বার্ষিক মেলার বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/9C27B0/fff?text=Mela4');"></div>
+                            <div class="sub-name">বিশেষ খাবার</div>
+                            <div class="sub-info">খাবার: জিলাপি, বাতাসা</div>
+                            <button class="btn btn-small" onclick="showModal('বার্ষিক মেলা - বিশেষ খাবার', 'বার্ষিক মেলার বিস্তারিত তথ্য ৪: মেলার বিশেষ আকর্ষণ হলো গরম গরম জিলাপি ও বাতাসা।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('মেলা_৫', 'বার্ষিক মেলার বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/9C27B0/fff?text=Mela5');"></div>
+                            <div class="sub-name">মেলা প্রাঙ্গণ</div>
+                            <div class="sub-info">আয়তন: বিশাল</div>
+                            <button class="btn btn-small" onclick="showModal('বার্ষিক মেলা - মেলা প্রাঙ্গণ', 'বার্ষিক মেলার বিস্তারিত তথ্য ৫: খোলা মাঠে এই মেলা বসে এবং এর ব্যাপ্তি অনেক বড়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div class="place-image">🌳</div>
+                <div class="place-content">
+                    <h3>প্রাচীন বটবৃক্ষ</h3>
+                    <p>শতবর্ষী গাছ, ঐতিহাসিক স্থান</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('বটবৃক্ষ_১', 'প্রাচীন বটবৃক্ষের বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/4CAF50/fff?text=B1');"></div>
+                            <div class="sub-name">গাছের বয়স</div>
+                            <div class="sub-info">প্রায়: ৩০০ বছর</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন বটবৃক্ষ - গাছের বয়স', 'প্রাচীন বটবৃক্ষের বিস্তারিত তথ্য ১: স্থানীয়দের মতে, গাছটির বয়স প্রায় ৩০০ বছরেরও বেশি।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('বটবৃক্ষ_২', 'প্রাচীন বটবৃক্ষের বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/4CAF50/fff?text=B2');"></div>
+                            <div class="sub-name">পার্শ্ববর্তী স্থাপনা</div>
+                            <div class="sub-info">স্থান: মন্দির</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন বটবৃক্ষ - পার্শ্ববর্তী স্থাপনা', 'প্রাচীন বটবৃক্ষের বিস্তারিত তথ্য ২: গাছের নিচে একটি ছোট মন্দির রয়েছে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('বটবৃক্ষ_৩', 'প্রাচীন বটবৃক্ষের বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/4CAF50/fff?text=B3');"></div>
+                            <div class="sub-name">আকাশের সাথে মিলন</div>
+                            <div class="sub-info">দৃশ্য: বিশালতা</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন বটবৃক্ষ - আকাশের সাথে মিলন', 'প্রাচীন বটবৃক্ষের বিস্তারিত তথ্য ৩: গাছটির বিশালতা সত্যিই মনোমুগ্ধকর।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('বটবৃক্ষ_৪', 'প্রাচীন বটবৃক্ষের বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/4CAF50/fff?text=B4');"></div>
+                            <div class="sub-name">গ্রামের বৈঠকখানা</div>
+                            <div class="sub-info">ব্যবহার: সভা</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন বটবৃক্ষ - গ্রামের বৈঠকখানা', 'প্রাচীন বটবৃক্ষের বিস্তারিত তথ্য ৪: গ্রামের মানুষজন এখানে সভা-সমাবেশ করে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('বটবৃক্ষ_৫', 'প্রাচীন বটবৃক্ষের বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/4CAF50/fff?text=B5');"></div>
+                            <div class="sub-name">শীতকালে ফল</div>
+                            <div class="sub-info">ফল: ডুমুর</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন বটবৃক্ষ - শীতকালে ফল', 'প্রাচীন বটবৃক্ষের বিস্তারিত তথ্য ৫: শীতকালে গাছে প্রচুর ডুমুর ফল ধরে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div class="place-image">🏫</div>
+                <div class="place-content">
+                    <h3>প্রাচীন পাঠশালা</h3>
+                    <p>শিক্ষার ঐতিহ্যবাহী কেন্দ্র</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('পাঠশালা_১', 'প্রাচীন পাঠশালার বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/03A9F4/fff?text=P1');"></div>
+                            <div class="sub-name">প্রতিষ্ঠাকাল</div>
+                            <div class="sub-info">সাল: ১৯০৫</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন পাঠশালা - প্রতিষ্ঠাকাল', 'প্রাচীন পাঠশালার বিস্তারিত তথ্য ১: এটি ১৯০৫ সালে স্থাপিত হয়েছিল।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('পাঠশালা_২', 'প্রাচীন পাঠশালার বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/03A9F4/fff?text=P2');"></div>
+                            <div class="sub-name">শিক্ষাদান পদ্ধতি</div>
+                            <div class="sub-info">পদ্ধতি: বেত</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন পাঠশালা - শিক্ষাদান পদ্ধতি', 'প্রাচীন পাঠশালার বিস্তারিত তথ্য ২: পুরোনো দিনের শিক্ষাদান পদ্ধতি এখনও কিছু অংশে বজায় আছে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('পাঠশালা_৩', 'প্রাচীন পাঠশালার বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/03A9F4/fff?text=P3');"></div>
+                            <div class="sub-name">শিক্ষকদের অবদান</div>
+                            <div class="sub-info">নাম: (নাম যুক্ত করুন)</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন পাঠশালা - শিক্ষকদের অবদান', 'প্রাচীন পাঠশালার বিস্তারিত তথ্য ৩: এই পাঠশালার শিক্ষকদের বিশেষ অবদান রয়েছে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('পাঠশালা_৪', 'প্রাচীন পাঠশালার বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/03A9F4/fff?text=P4');"></div>
+                            <div class="sub-name">পাঠশালার ভবন</div>
+                            <div class="sub-info">ধরন: মাটির ঘর</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন পাঠশালা - পাঠশালার ভবন', 'প্রাচীন পাঠশালার বিস্তারিত তথ্য ৪: মাটির তৈরি পুরোনো ভবনটি দেখতে সুন্দর।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('পাঠশালা_৫', 'প্রাচীন পাঠশালার বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/03A9F4/fff?text=P5');"></div>
+                            <div class="sub-name">বার্ষিক ক্রীড়া</div>
+                            <div class="sub-info">সময়: জানুয়ারি</div>
+                            <button class="btn btn-small" onclick="showModal('প্রাচীন পাঠশালা - বার্ষিক ক্রীড়া', 'প্রাচীন পাঠশালার বিস্তারিত তথ্য ৫: প্রতি বছর জানুয়ারি মাসে বার্ষিক ক্রীড়া প্রতিযোগিতা হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="section" id="culture">
+        <h2 class="section-title">ঐতিহ্য ও সংস্কৃতি</h2>
+        <div class="places-grid">
+            
+            <div class="place-card">
+                <div class="place-image">👘</div>
+                <div class="place-content">
+                    <h3>ঐতিহ্যবাহী পোশাক</h3>
+                    <p>লুঙ্গি, শাড়ি, পাঞ্জাবি - আমাদের নিজস্ব পোশাক</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('পোশাক_১', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/F06292/fff?text=C1');"></div>
+                            <div class="sub-name">তাঁতের শাড়ি</div>
+                            <div class="sub-info">বিশেষত্ব: নকশা</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহ্যবাহী পোশাক - তাঁতের শাড়ি', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত তথ্য ১: এই অঞ্চলের তাঁতের শাড়ির নকশা এবং গুণগত মান খুবই ভালো।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('পোশাক_২', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/F06292/fff?text=C2');"></div>
+                            <div class="sub-name">হাতের কাজ করা পাঞ্জাবি</div>
+                            <div class="sub-info">সময়: ঈদ, পূজা</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহ্যবাহী পোশাক - হাতের কাজ করা পাঞ্জাবি', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত তথ্য ২: উৎসবে হাতে কাজ করা পাঞ্জাবি পরার চল রয়েছে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('পোশাক_৩', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/F06292/fff?text=C3');"></div>
+                            <div class="sub-name">লুঙ্গি ও ফতুয়া</div>
+                            <div class="sub-info">পোশাক: দৈনন্দিন</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহ্যবাহী পোশাক - লুঙ্গি ও ফতুয়া', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত তথ্য ৩: পুরুষদের দৈনন্দিন পোশাক হিসেবে লুঙ্গি ও ফতুয়া জনপ্রিয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('পোশাক_৪', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/F06292/fff?text=C4');"></div>
+                            <div class="sub-name">গামছা</div>
+                            <div class="sub-info">ব্যবহার: বহুবিধ</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহ্যবাহী পোশাক - গামছা', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত তথ্য ৪: গামছা এই অঞ্চলের সংস্কৃতির একটি অংশ।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('পোশাক_৫', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/F06292/fff?text=C5');"></div>
+                            <div class="sub-name">মেয়েদের সালোয়ার কামিজ</div>
+                            <div class="sub-info">পোশাক: আধুনিক</div>
+                            <button class="btn btn-small" onclick="showModal('ঐতিহ্যবাহী পোশাক - মেয়েদের সালোয়ার কামিজ', 'ঐতিহ্যবাহী পোশাকের বিস্তারিত তথ্য ৫: আধুনিক পোশাক হিসেবে সালোয়ার কামিজের জনপ্রিয়তা বাড়ছে।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="place-card">
+                <div class="place-image">🍛</div>
+                <div class="place-content">
+                    <h3>স্থানীয় খাবার</h3>
+                    <p>পিঠা, পায়েস, বিশেষ পদ</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('খাবার_১', 'স্থানীয় খাবারের বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FF5722/fff?text=K1');"></div>
+                            <div class="sub-name">ভাপা পিঠা</div>
+                            <div class="sub-info">উপাদান: চালের গুঁড়ো, গুড়</div>
+                            <button class="btn btn-small" onclick="showModal('স্থানীয় খাবার - ভাপা পিঠা', 'স্থানীয় খাবারের বিস্তারিত তথ্য ১: শীতকালে এই পিঠা খুব জনপ্রিয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('খাবার_২', 'স্থানীয় খাবারের বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FF5722/fff?text=K2');"></div>
+                            <div class="sub-name">নকুলদানা</div>
+                            <div class="sub-info">উপাদান: চিনি</div>
+                            <button class="btn btn-small" onclick="showModal('স্থানীয় খাবার - নকুলদানা', 'স্থানীয় খাবারের বিস্তারিত তথ্য ২: এটি এক ধরনের মিষ্টি খাবার যা চিনি দিয়ে তৈরি।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('খাবার_৩', 'স্থানীয় খাবারের বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FF5722/fff?text=K3');"></div>
+                            <div class="sub-name">দুধ পুলি</div>
+                            <div class="sub-info">উপাদান: দুধ, ক্ষীর</div>
+                            <button class="btn btn-small" onclick="showModal('স্থানীয় খাবার - দুধ পুলি', 'স্থানীয় খাবারের বিস্তারিত তথ্য ৩: দুধ ও ক্ষীর দিয়ে তৈরি সুস্বাদু পিঠা।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('খাবার_৪', 'স্থানীয় খাবারের বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FF5722/fff?text=K4');"></div>
+                            <div class="sub-name">সরষে ইলিশ</div>
+                            <div class="sub-info">পদ: মাছ</div>
+                            <button class="btn btn-small" onclick="showModal('স্থানীয় খাবার - সরষে ইলিশ', 'স্থানীয় খাবারের বিস্তারিত তথ্য ৪: ঐতিহ্যবাহী বাংলা মাছের পদ।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('খাবার_৫', 'স্থানীয় খাবারের বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FF5722/fff?text=K5');"></div>
+                            <div class="sub-name">চালের রুটি ও মাংস</div>
+                            <div class="sub-info">বিশেষ: উৎসবের খাবার</div>
+                            <button class="btn btn-small" onclick="showModal('স্থানীয় খাবার - চালের রুটি ও মাংস', 'স্থানীয় খাবারের বিস্তারিত তথ্য ৫: উৎসবের দিনগুলিতে এই খাবার তৈরি হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div class="place-image">🏏</div>
+                <div class="place-content">
+                    <h3>খেলাধুলা</h3>
+                    <p>হাডুডু, গোল্লাছুট, ক্রিকেট</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('খেলাধুলা_১', 'খেলাধুলার বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/3F51B5/fff?text=G1');"></div>
+                            <div class="sub-name">হাডুডু প্রতিযোগিতা</div>
+                            <div class="sub-info">সময়: গ্রীষ্মকাল</div>
+                            <button class="btn btn-small" onclick="showModal('খেলাধুলা - হাডুডু প্রতিযোগিতা', 'খেলাধুলার বিস্তারিত তথ্য ১: জাতীয় খেলা হাডুডুর নিয়মিত প্রতিযোগিতা হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('খেলাধুলা_২', 'খেলাধুলার বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/3F51B5/fff?text=G2');"></div>
+                            <div class="sub-name">গোল্লাছুট</div>
+                            <div class="sub-info">খেলা: গ্রামীণ</div>
+                            <button class="btn btn-small" onclick="showModal('খেলাধুলা - গোল্লাছুট', 'খেলাধুলার বিস্তারিত তথ্য ২: এটি একটি জনপ্রিয় গ্রামীণ খেলা।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('খেলাধুলা_৩', 'খেলাধুলার বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/3F51B5/fff?text=G3');"></div>
+                            <div class="sub-name">ক্রিকেট টুর্নামেন্ট</div>
+                            <div class="sub-info">সময়: শীতকাল</div>
+                            <button class="btn btn-small" onclick="showModal('খেলাধুলা - ক্রিকেট টুর্নামেন্ট', 'খেলাধুলার বিস্তারিত তথ্য ৩: শীতকালে বড় পরিসরে ক্রিকেট টুর্নামেন্ট হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('খেলাধুলা_৪', 'খেলাধুলার বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/3F51B5/fff?text=G4');"></div>
+                            <div class="sub-name">ফুটবল খেলা</div>
+                            <div class="sub-info">সময়: বর্ষাকাল</div>
+                            <button class="btn btn-small" onclick="showModal('খেলাধুলা - ফুটবল খেলা', 'খেলাধুলার বিস্তারিত তথ্য ৪: বর্ষাকালে কাদামাটির মাঠে ফুটবল খেলা হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('খেলাধুলা_৫', 'খেলাধুলার বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/3F51B5/fff?text=G5');"></div>
+                            <div class="sub-name">দড়ি লাফানো</div>
+                            <div class="sub-info">খেলা: মেয়েদের</div>
+                            <button class="btn btn-small" onclick="showModal('খেলাধুলা - দড়ি লাফানো', 'খেলাধুলার বিস্তারিত তথ্য ৫: শিশুদের মধ্যে দড়ি লাফানো একটি জনপ্রিয় খেলা।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div class="place-image">🎵</div>
+                <div class="place-content">
+                    <h3>লোকসংগীত</h3>
+                    <p>বাউল, ভাটিয়ালি, পল্লীগীতি</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('সংগীত_১', 'লোকসংগীতের বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/00BCD4/fff?text=S1');"></div>
+                            <div class="sub-name">বাউল গান</div>
+                            <div class="sub-info">শিল্পী: (নাম যুক্ত করুন)</div>
+                            <button class="btn btn-small" onclick="showModal('লোকসংগীত - বাউল গান', 'লোকসংগীতের বিস্তারিত তথ্য ১: এই অঞ্চলের বাউল শিল্পীরা খুবই প্রসিদ্ধ।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('সংগীত_২', 'লোকসংগীতের বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/00BCD4/fff?text=S2');"></div>
+                            <div class="sub-name">ভাটিয়ালি</div>
+                            <div class="sub-info">উৎপত্তি: নদী</div>
+                            <button class="btn btn-small" onclick="showModal('লোকসংগীত - ভাটিয়ালি', 'লোকসংগীতের বিস্তারিত তথ্য ২: নদীমাতৃক হওয়ায় ভাটিয়ালি গান জনপ্রিয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('সংগীত_৩', 'লোকসংগীতের বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/00BCD4/fff?text=S3');"></div>
+                            <div class="sub-name">পল্লীগীতি</div>
+                            <div class="sub-info">বিষয়: গ্রামীণ জীবন</div>
+                            <button class="btn btn-small" onclick="showModal('লোকসংগীত - পল্লীগীতি', 'লোকসংগীতের বিস্তারিত তথ্য ৩: গ্রামের সাধারণ মানুষের জীবন নিয়ে এই গানগুলো রচিত হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('সংগীত_৪', 'লোকসংগীতের বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/00BCD4/fff?text=S4');"></div>
+                            <div class="sub-name">যাত্রা ও পালাগান</div>
+                            <div class="sub-info">সময়: উৎসব</div>
+                            <button class="btn btn-small" onclick="showModal('লোকসংগীত - যাত্রা ও পালাগান', 'লোকসংগীতের বিস্তারিত তথ্য ৪: স্থানীয় উৎসবগুলিতে পালাগানের আয়োজন করা হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('সংগীত_৫', 'লোকসংগীতের বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/00BCD4/fff?text=S5');"></div>
+                            <div class="sub-name">যন্ত্রসংগীত</div>
+                            <div class="sub-info">বাদ্য: বাঁশি, একতারা</div>
+                            <button class="btn btn-small" onclick="showModal('লোকসংগীত - যন্ত্রসংগীত', 'লোকসংগীতের বিস্তারিত তথ্য ৫: বাঁশি ও একতারা এই অঞ্চলের জনপ্রিয় লোকবাদ্য।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div class="place-image">🎨</div>
+                <div class="place-content">
+                    <h3>হস্তশিল্প</h3>
+                    <p>মাটির কাজ, বাঁশ-বেতের শিল্প</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('হস্তশিল্প_১', 'হস্তশিল্পের বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFC107/fff?text=H1');"></div>
+                            <div class="sub-name">মাটির পুতুল</div>
+                            <div class="sub-info">স্থান: কুমার পাড়া</div>
+                            <button class="btn btn-small" onclick="showModal('হস্তশিল্প - মাটির পুতুল', 'হস্তশিল্পের বিস্তারিত তথ্য ১: কুমার পাড়ার শিল্পীরা সুন্দর মাটির পুতুল তৈরি করেন।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('হস্তশিল্প_২', 'হস্তশিল্পের বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFC107/fff?text=H2');"></div>
+                            <div class="sub-name">বাঁশের ঝুড়ি</div>
+                            <div class="sub-info">উপকরণ: বাঁশ</div>
+                            <button class="btn btn-small" onclick="showModal('হস্তশিল্প - বাঁশের ঝুড়ি', 'হস্তশিল্পের বিস্তারিত তথ্য ২: বাঁশ দিয়ে তৈরি ঝুড়ি ও অন্যান্য গৃহস্থালী সামগ্রী।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('হস্তশিল্প_৩', 'হস্তশিল্পের বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFC107/fff?text=H3');"></div>
+                            <div class="sub-name">বেতের আসবাবপত্র</div>
+                            <div class="sub-info">পণ্য: চেয়ার, টেবিল</div>
+                            <button class="btn btn-small" onclick="showModal('হস্তশিল্প - বেতের আসবাবপত্র', 'হস্তশিল্পের বিস্তারিত তথ্য ৩: বেতের তৈরি হালকা ও আরামদায়ক আসবাবপত্র।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('হস্তশিল্প_৪', 'হস্তশিল্পের বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFC107/fff?text=H4');"></div>
+                            <div class="sub-name">কাঁথা সেলাই</div>
+                            <div class="sub-info">কাজ: সূচিশিল্প</div>
+                            <button class="btn btn-small" onclick="showModal('হস্তশিল্প - কাঁথা সেলাই', 'হস্তশিল্পের বিস্তারিত তথ্য ৪: নকশী কাঁথা এই অঞ্চলের মেয়েদের ঐতিহ্যবাহী সূচিশিল্প।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('হস্তশিল্প_৫', 'হস্তশিল্পের বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/FFC107/fff?text=H5');"></div>
+                            <div class="sub-name">পাটজাত পণ্য</div>
+                            <div class="sub-info">পণ্য: দড়ি, ব্যাগ</div>
+                            <button class="btn btn-small" onclick="showModal('হস্তশিল্প - পাটজাত পণ্য', 'হস্তশিল্পের বিস্তারিত তথ্য ৫: পাট এই অঞ্চলের প্রধান ফসল হওয়ায় পাটজাত পণ্যও তৈরি হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div class="place-image">🌾</div>
+                <div class="place-content">
+                    <h3>কৃষি ঐতিহ্য</h3>
+                    <p>ধান, পাট, সবজি চাষ</p>
+                    <a href="#" class="btn" onclick="toggleSubOptions(this)">সাব-অপশন দেখুন</a>
+                    <div class="sub-options-grid" style="display: none;">
+                        <div class="sub-option-card" onclick="showModal('কৃষি_১', 'কৃষি ঐতিহ্যের বিস্তারিত ১')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/795548/fff?text=Agri1');"></div>
+                            <div class="sub-name">গরুর লাঙল</div>
+                            <div class="sub-info">পদ্ধতি: ঐতিহ্যবাহী</div>
+                            <button class="btn btn-small" onclick="showModal('কৃষি ঐতিহ্য - গরুর লাঙল', 'কৃষি ঐতিহ্যের বিস্তারিত তথ্য ১: লাঙল দিয়ে জমি চাষের প্রাচীন পদ্ধতি এখনও প্রচলিত।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('কৃষি_২', 'কৃষি ঐতিহ্যের বিস্তারিত ২')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/795548/fff?text=Agri2');"></div>
+                            <div class="sub-name">নতুন ধানের উৎসব</div>
+                            <div class="sub-info">সময়: নবান্ন</div>
+                            <button class="btn btn-small" onclick="showModal('কৃষি ঐতিহ্য - নতুন ধানের উৎসব', 'কৃষি ঐতিহ্যের বিস্তারিত তথ্য ২: নবান্ন উৎসব নতুন ধান ঘরে তোলার আনন্দ।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('কৃষি_৩', 'কৃষি ঐতিহ্যের বিস্তারিত ৩')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/795548/fff?text=Agri3');"></div>
+                            <div class="sub-name">পাট চাষ</div>
+                            <div class="sub-info">ফসল: সোনালী আঁশ</div>
+                            <button class="btn btn-small" onclick="showModal('কৃষি ঐতিহ্য - পাট চাষ', 'কৃষি ঐতিহ্যের বিস্তারিত তথ্য ৩: পাট এই অঞ্চলের অন্যতম প্রধান অর্থকরী ফসল।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('কৃষি_৪', 'কৃষি ঐতিহ্যের বিস্তারিত ৪')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/795548/fff?text=Agri4');"></div>
+                            <div class="sub-name">বিভিন্ন সবজি</div>
+                            <div class="sub-info">সবজি: টমেটো, শিম</div>
+                            <button class="btn btn-small" onclick="showModal('কৃষি ঐতিহ্য - বিভিন্ন সবজি', 'কৃষি ঐতিহ্যের বিস্তারিত তথ্য ৪: বিভিন্ন ধরনের টাটকা সবজি চাষ হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                        <div class="sub-option-card" onclick="showModal('কৃষি_৫', 'কৃষি ঐতিহ্যের বিস্তারিত ৫')">
+                            <div class="sub-image" style="background-image: url('https://via.placeholder.com/100/795548/fff?text=Agri5');"></div>
+                            <div class="sub-name">কৃষি যন্ত্রপাতি</div>
+                            <div class="sub-info">যন্ত্র: সেচ পাম্প</div>
+                            <button class="btn btn-small" onclick="showModal('কৃষি ঐতিহ্য - কৃষি যন্ত্রপাতি', 'কৃষি ঐতিহ্যের বিস্তারিত তথ্য ৫: আধুনিক কৃষিকাজের জন্য সেচ পাম্প ব্যবহার করা হয়।')">বিস্তারিত দেখুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="section" id="people">
+        <h2 class="section-title">গুণী মানুষদের তালিকা</h2>
+        <div class="people-grid">
+            
+            <div class="person-card">
+                <div class="person-avatar">👨‍🏫</div>
+                <h3>শিক্ষক সমাজ</h3>
+                <div class="person-role">শিক্ষায় বিশেষ অবদান</div>
+                <p>আমাদের সমাজের শিক্ষকরা...</p>
+                <a href="#" class="btn" onclick="toggleSubOptions(this)">বিস্তারিত তালিকা</a>
+                <div class="sub-options-grid" style="display: none;">
+                    <div class="sub-option-card" onclick="showModal('শিক্ষক_১', 'নাম: আঃ মজিদ, জন্ম: ১৯২০, মৃত্যু: ১৯৯৮, বিস্তারিত: স্থানীয় স্কুলে বহু বছর শিক্ষকতা করেছেন।')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/6A1B9A/fff?text=T1');"></div>
+                        <div class="sub-name">আঃ মজিদ</div>
+                        <div class="sub-info">১৯২০ - ১৯৯৮</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - আঃ মজিদ', 'জন্ম: ১৯২০, মৃত্যু: ১৯৯৮। স্থানীয় স্কুলে বহু বছর শিক্ষকতা করেছেন এবং বহু ছাত্রকে আলোকিত করেছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('শিক্ষক_২', 'নাম: মমতাজ বেগম, জন্ম: ১৯৪৫, মৃত্যু: নেই, বিস্তারিত: নারী শিক্ষায় তার অবদান অপরিসীম।')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/6A1B9A/fff?text=T2');"></div>
+                        <div class="sub-name">মমতাজ বেগম</div>
+                        <div class="sub-info">জন্ম: ১৯৪৫</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - মমতাজ বেগম', 'জন্ম: ১৯৪৫। নারী শিক্ষায় তার অবদান অপরিসীম, তিনি মেয়েদের জন্য একটি পাঠশালা প্রতিষ্ঠা করেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('শিক্ষক_৩', 'নাম: আব্দুল হালিম, জন্ম: ১৯৩০, মৃত্যু: ২০১৭, বিস্তারিত: তার হাতে বহু গুণী ছাত্র তৈরি হয়েছে।')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/6A1B9A/fff?text=T3');"></div>
+                        <div class="sub-name">আব্দুল হালিম</div>
+                        <div class="sub-info">১৯৩০ - ২০১৭</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - আব্দুল হালিম', 'জন্ম: ১৯৩০, মৃত্যু: ২০১৭। গণিত বিষয়ে তার দক্ষতা ছিল এবং বহু ছাত্রকে বিনামূল্যে পড়িয়েছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('শিক্ষক_৪', 'নাম: রওশন আরা, জন্ম: ১৯৬০, মৃত্যু: নেই, বিস্তারিত: বর্তমান শিক্ষাব্যবস্থায় তার অবদান রয়েছে।')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/6A1B9A/fff?text=T4');"></div>
+                        <div class="sub-name">রওশন আরা</div>
+                        <div class="sub-info">জন্ম: ১৯৬০</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - রওশন আরা', 'জন্ম: ১৯৬০। তিনি আধুনিক শিক্ষাদান পদ্ধতিতে বিশ্বাসী এবং প্রযুক্তির ব্যবহারকে উৎসাহিত করেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('শিক্ষক_৫', 'নাম: কামরুল ইসলাম, জন্ম: ১৯৭২, মৃত্যু: নেই, বিস্তারিত: তিনি ক্রীড়া প্রশিক্ষক হিসেবেও পরিচিত।')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/6A1B9A/fff?text=T5');"></div>
+                        <div class="sub-name">কামরুল ইসলাম</div>
+                        <div class="sub-info">জন্ম: ১৯৭২</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - কামরুল ইসলাম', 'জন্ম: ১৯৭২। তিনি স্কুলের ক্রীড়া প্রশিক্ষক এবং বহুবার জেলা পর্যায়ে পুরস্কার পেয়েছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person-card">
+                <div class="person-avatar">⚕️</div>
+                <h3>ডাক্তার সমাজ</h3>
+                <div class="person-role">স্বাস্থ্যসেবায় নিবেদিত</div>
+                <p>আমাদের ইউনিয়নের চিকিৎসকরা...</p>
+                <a href="#" class="btn" onclick="toggleSubOptions(this)">বিস্তারিত তালিকা</a>
+                <div class="sub-options-grid" style="display: none;">
+                    <div class="sub-option-card" onclick="showModal('ডাক্তার_১', 'ডাক্তারের বিস্তারিত ১')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/E91E63/fff?text=D1');"></div>
+                        <div class="sub-name">ডাঃ আক্তার হোসেন</div>
+                        <div class="sub-info">জন্ম: ১৯৫৫</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - ডাঃ আক্তার হোসেন', 'জন্ম: ১৯৫৫। গ্রামের দরিদ্র মানুষের জন্য বিনামূল্যে চিকিৎসা সেবা প্রদান করেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('ডাক্তার_২', 'ডাক্তারের বিস্তারিত ২')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/E91E63/fff?text=D2');"></div>
+                        <div class="sub-name">ডাঃ ফরিদা বেগম</div>
+                        <div class="sub-info">নারী: শিশু বিশেষজ্ঞ</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - ডাঃ ফরিদা বেগম', 'নারী ও শিশু স্বাস্থ্যে বিশেষ অবদান রেখেছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('ডাক্তার_৩', 'ডাক্তারের বিস্তারিত ৩')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/E91E63/fff?text=D3');"></div>
+                        <div class="sub-name">ডাঃ সুজন রায়</div>
+                        <div class="sub-info">জন্ম: ১৯৭৮</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - ডাঃ সুজন রায়', 'তিনি ইউনিয়নের স্বাস্থ্যকেন্দ্রে নিয়মিত সেবা দেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('ডাক্তার_৪', 'ডাক্তারের বিস্তারিত ৪')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/E91E63/fff?text=D4');"></div>
+                        <div class="sub-name">ডাঃ মনোয়ারা</div>
+                        <div class="sub-info">মৃত্যু: ২০০৫</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - ডাঃ মনোয়ারা', 'প্রয়াত ডাঃ মনোয়ারা তার সময়ের একজন জনপ্রিয় চিকিৎসক ছিলেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('ডাক্তার_৫', 'ডাক্তারের বিস্তারিত ৫')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/E91E63/fff?text=D5');"></div>
+                        <div class="sub-name">ডাঃ জহিরুল</div>
+                        <div class="sub-info">সেবা: জরুরি</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - ডাঃ জহিরুল', 'জরুরি স্বাস্থ্যসেবা নিশ্চিত করতে তার প্রচেষ্টা অনবদ্য।')">বিস্তারিত দেখুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person-card">
+                <div class="person-avatar">🎨</div>
+                <h3>শিল্পী সমাজ</h3>
+                <div class="person-role">সংস্কৃতি ও শিল্পে অগ্রণী</div>
+                <p>আমাদের স্থানীয় শিল্পীরা...</p>
+                <a href="#" class="btn" onclick="toggleSubOptions(this)">বিস্তারিত তালিকা</a>
+                <div class="sub-options-grid" style="display: none;">
+                    <div class="sub-option-card" onclick="showModal('শিল্পী_১', 'শিল্পীর বিস্তারিত ১')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FF9800/fff?text=A1');"></div>
+                        <div class="sub-name">হৃদয় খান</div>
+                        <div class="sub-info">ক্ষেত্র: সঙ্গীত</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - হৃদয় খান', 'তিনি একজন জনপ্রিয় লোকসংগীত শিল্পী।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('শিল্পী_২', 'শিল্পীর বিস্তারিত ২')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FF9800/fff?text=A2');"></div>
+                        <div class="sub-name">মিনা খাতুন</div>
+                        <div class="sub-info">ক্ষেত্র: নকশী কাঁথা</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - মিনা খাতুন', 'নকশী কাঁথা শিল্পে তার বিশেষ খ্যাতি রয়েছে।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('শিল্পী_৩', 'শিল্পীর বিস্তারিত ৩')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FF9800/fff?text=A3');"></div>
+                        <div class="sub-name">মনোজ কুমার</div>
+                        <div class="sub-info">ক্ষেত্র: চিত্রশিল্পী</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - মনোজ কুমার', 'তিনি স্থানীয় দৃশ্য নিয়ে চিত্রাঙ্কন করেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('শিল্পী_৪', 'শিল্পীর বিস্তারিত ৪')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FF9800/fff?text=A4');"></div>
+                        <div class="sub-name">তাজুল ইসলাম</div>
+                        <div class="sub-info">ক্ষেত্র: বাদ্যযন্ত্র</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - তাজুল ইসলাম', 'তিনি একতারা বাজানোতে পারদর্শী।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('শিল্পী_৫', 'শিল্পীর বিস্তারিত ৫')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FF9800/fff?text=A5');"></div>
+                        <div class="sub-name">শ্যামল মিত্র</div>
+                        <div class="sub-info">ক্ষেত্র: যাত্রা</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - শ্যামল মিত্র', 'তিনি একজন প্রতিষ্ঠিত যাত্রা শিল্পী।')">বিস্তারিত দেখুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person-card">
+                <div class="person-avatar">🎖️</div>
+                <h3>মুক্তিযোদ্ধা</h3>
+                <div class="person-role">দেশের স্বাধীনতায় অবদান</div>
+                <p>আমাদের বীর মুক্তিযোদ্ধারা...</p>
+                <a href="#" class="btn" onclick="toggleSubOptions(this)">বিস্তারিত তালিকা</a>
+                <div class="sub-options-grid" style="display: none;">
+                    <div class="sub-option-card" onclick="showModal('মুক্তিযোদ্ধা_১', 'মুক্তিযোদ্ধার বিস্তারিত ১')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/D32F2F/fff?text=M1');"></div>
+                        <div class="sub-name">বীর মুক্তিযোদ্ধা ক</div>
+                        <div class="sub-info">সেক্টর: ৪</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - বীর মুক্তিযোদ্ধা ক', 'মুক্তিযুদ্ধে ৪ নং সেক্টরে তার সাহসিকতার জন্য তিনি সুপরিচিত।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('মুক্তিযোদ্ধা_২', 'মুক্তিযোদ্ধার বিস্তারিত ২')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/D32F2F/fff?text=M2');"></div>
+                        <div class="sub-name">বীর মুক্তিযোদ্ধা খ</div>
+                        <div class="sub-info">জন্ম: ১৯৫২</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - বীর মুক্তিযোদ্ধা খ', 'তিনি স্থানীয় প্রতিরোধ যুদ্ধে নেতৃত্ব দিয়েছিলেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('মুক্তিযোদ্ধা_৩', 'মুক্তিযোদ্ধার বিস্তারিত ৩')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/D32F2F/fff?text=M3');"></div>
+                        <div class="sub-name">শহীদ গ</div>
+                        <div class="sub-info">শহীদ: ১৯৭১</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - শহীদ গ', '১৯৭১ সালে পাকবাহিনীর হাতে শহীদ হন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('মুক্তিযোদ্ধা_৪', 'মুক্তিযোদ্ধার বিস্তারিত ৪')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/D32F2F/fff?text=M4');"></div>
+                        <div class="sub-name">বীর মুক্তিযোদ্ধা ঘ</div>
+                        <div class="sub-info">যুদ্ধ: সম্মুখ</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - বীর মুক্তিযোদ্ধা ঘ', 'তিনি সম্মুখ যুদ্ধে অংশগ্রহণ করেছিলেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('মুক্তিযোদ্ধা_৫', 'মুক্তিযোদ্ধার বিস্তারিত ৫')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/D32F2F/fff?text=M5');"></div>
+                        <div class="sub-name">বীর মুক্তিযোদ্ধা ঙ</div>
+                        <div class="sub-info">পদক: বীর প্রতীক</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - বীর মুক্তিযোদ্ধা ঙ', 'তিনি বীর প্রতীক খেতাবে ভূষিত হয়েছিলেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person-card">
+                <div class="person-avatar">📚</div>
+                <h3>লেখক সমাজ</h3>
+                <div class="person-role">সাহিত্যে উল্লেখযোগ্য অবদান</div>
+                <p>আমাদের ইউনিয়নের লেখক...</p>
+                <a href="#" class="btn" onclick="toggleSubOptions(this)">বিস্তারিত তালিকা</a>
+                <div class="sub-options-grid" style="display: none;">
+                    <div class="sub-option-card" onclick="showModal('লেখক_১', 'লেখকের বিস্তারিত ১')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/009688/fff?text=W1');"></div>
+                        <div class="sub-name">শফিকুর রহমান</div>
+                        <div class="sub-info">ক্ষেত্র: কবিতা</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - শফিকুর রহমান', 'তিনি একজন জনপ্রিয় কবি। তার লেখায় গ্রামীণ জীবনের ছবি ফুটে উঠেছে।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('লেখক_২', 'লেখকের বিস্তারিত ২')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/009688/fff?text=W2');"></div>
+                        <div class="sub-name">ফাহমিদা আক্তার</div>
+                        <div class="sub-info">ক্ষেত্র: ছোট গল্প</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - ফাহমিদা আক্তার', 'তিনি ছোট গল্প লেখক হিসেবে পরিচিত।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('লেখক_৩', 'লেখকের বিস্তারিত ৩')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/009688/fff?text=W3');"></div>
+                        <div class="sub-name">আলমগীর হোসেন</div>
+                        <div class="sub-info">ক্ষেত্র: প্রবন্ধ</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - আলমগীর হোসেন', 'ইতিহাস ও ঐতিহ্য নিয়ে তার একাধিক প্রবন্ধ রয়েছে।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('লেখক_৪', 'লেখকের বিস্তারিত ৪')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/009688/fff?text=W4');"></div>
+                        <div class="sub-name">আরিফা রহমান</div>
+                        <div class="sub-info">ক্ষেত্র: উপন্যাস</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - আরিফা রহমান', 'তিনি আঞ্চলিক ভাষার ব্যবহার করে উপন্যাস লেখেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('লেখক_৫', 'লেখকের বিস্তারিত ৫')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/009688/fff?text=W5');"></div>
+                        <div class="sub-name">কাজী মুকুল</div>
+                        <div class="sub-info">ক্ষেত্র: ছড়া</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - কাজী মুকুল', 'শিশুদের জন্য ছড়া লেখায় তিনি খ্যাতি অর্জন করেছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person-card">
+                <div class="person-avatar">💼</div>
+                <h3>উদ্যোক্তা</h3>
+                <div class="person-role">ব্যবসায়ে সফল</div>
+                <p>আমাদের সফল উদ্যোক্তারা...</p>
+                <a href="#" class="btn" onclick="toggleSubOptions(this)">বিস্তারিত তালিকা</a>
+                <div class="sub-options-grid" style="display: none;">
+                    <div class="sub-option-card" onclick="showModal('উদ্যোক্তা_১', 'উদ্যোক্তার বিস্তারিত ১')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FFB300/fff?text=E1');"></div>
+                        <div class="sub-name">নজরুল ইসলাম</div>
+                        <div class="sub-info">ক্ষেত্র: কৃষি খামার</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - নজরুল ইসলাম', 'আধুনিক পদ্ধতিতে কৃষি খামার গড়ে তুলেছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('উদ্যোক্তা_২', 'উদ্যোক্তার বিস্তারিত ২')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FFB300/fff?text=E2');"></div>
+                        <div class="sub-name">সালমা বেগম</div>
+                        <div class="sub-info">ক্ষেত্র: হস্তশিল্প</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - সালমা বেগম', 'হস্তশিল্পের একটি ছোট কারখানা স্থাপন করেছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('উদ্যোক্তা_৩', 'উদ্যোক্তার বিস্তারিত ৩')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FFB300/fff?text=E3');"></div>
+                        <div class="sub-name">ফয়েজ উদ্দিন</div>
+                        <div class="sub-info">ক্ষেত্র: পরিবহন</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - ফয়েজ উদ্দিন', 'স্থানীয় পরিবহন ব্যবসায় তার বড় অবদান রয়েছে।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('উদ্যোক্তা_৪', 'উদ্যোক্তার বিস্তারিত ৪')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FFB300/fff?text=E4');"></div>
+                        <div class="sub-name">আব্দুস সাত্তার</div>
+                        <div class="sub-info">ক্ষেত্র: মৎস্য চাষ</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - আব্দুস সাত্তার', 'মৎস্য চাষে তিনি স্বাবলম্বী হয়েছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('উদ্যোক্তা_৫', 'উদ্যোক্তার বিস্তারিত ৫')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/FFB300/fff?text=E5');"></div>
+                        <div class="sub-name">মমতাজ আলী</div>
+                        <div class="sub-info">ক্ষেত্র: কুটির শিল্প</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - মমতাজ আলী', 'ঐতিহ্যবাহী কুটির শিল্প সংরক্ষণে তার ভূমিকা অনবদ্য।')">বিস্তারিত দেখুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person-card">
+                <div class="person-avatar">👨‍🎓</div>
+                <h3>ঢাকা বিশ্ববিদ্যালয় স্টুডেন্ট</h3>
+                <div class="person-role">শিক্ষা ক্ষেত্রে যাদের অবদান</div>
+                <p>ঢাকা বিশ্ববিদ্যালয়ের কৃতী ছাত্ররা...</p>
+                <a href="#" class="btn" onclick="toggleSubOptions(this)">বিস্তারিত তালিকা</a>
+                <div class="sub-options-grid" style="display: none;">
+                    <div class="sub-option-card" onclick="showModal('ডিইউ_১', 'ডিইউ স্টুডেন্টের বিস্তারিত ১')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/81C784/fff?text=DU1');"></div>
+                        <div class="sub-name">তাজিন আক্তার</div>
+                        <div class="sub-info">বিভাগ: অর্থনীতি</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - তাজিন আক্তার', 'ঢাকা বিশ্ববিদ্যালয়ের অর্থনীতি বিভাগের কৃতী ছাত্রী।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('ডিইউ_২', 'ডিইউ স্টুডেন্টের বিস্তারিত ২')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/81C784/fff?text=DU2');"></div>
+                        <div class="sub-name">মনিরুল ইসলাম</div>
+                        <div class="sub-info">বিভাগ: আইন</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - মনিরুল ইসলাম', 'তিনি আইন বিভাগে পড়াশোনা করে এখন বিচারক হিসেবে কাজ করছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('ডিইউ_৩', 'ডিইউ স্টুডেন্টের বিস্তারিত ৩')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/81C784/fff?text=DU3');"></div>
+                        <div class="sub-name">শামীম আহমেদ</div>
+                        <div class="sub-info">বিভাগ: ইংরেজি</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - শামীম আহমেদ', 'তিনি ইংরেজি সাহিত্যে পড়াশোনা করে শিক্ষকতা করছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('ডিইউ_৪', 'ডিইউ স্টুডেন্টের বিস্তারিত ৪')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/81C784/fff?text=DU4');"></div>
+                        <div class="sub-name">রিপা মজুমদার</div>
+                        <div class="sub-info">বিভাগ: বিজ্ঞান</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - রিপা মজুমদার', 'বিজ্ঞান গবেষণায় তার বিশেষ অবদান রয়েছে।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('ডিইউ_৫', 'ডিইউ স্টুডেন্টের বিস্তারিত ৫')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/81C784/fff?text=DU5');"></div>
+                        <div class="sub-name">আদনান মাহমুদ</div>
+                        <div class="sub-info">বিভাগ: ইতিহাস</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - আদনান মাহমুদ', 'তিনি এই অঞ্চলের ইতিহাস নিয়ে গবেষণা করেছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person-card">
+                <div class="person-avatar">🏛️</div>
+                <h3>রাজনীতিবিদ</h3>
+                <div class="person-role">দেশ গড়তে যাদের অবদান</div>
+                <p>আমাদের ইউনিয়নের রাজনৈতিক নেতৃত্ব...</p>
+                <a href="#" class="btn" onclick="toggleSubOptions(this)">বিস্তারিত তালিকা</a>
+                <div class="sub-options-grid" style="display: none;">
+                    <div class="sub-option-card" onclick="showModal('রাজনীতিবিদ_১', 'রাজনীতিবিদের বিস্তারিত ১')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/7CB342/fff?text=Poli1');"></div>
+                        <div class="sub-name">মো: আব্দুল্লাহ</div>
+                        <div class="sub-info">পদ: প্রাক্তন চেয়ারম্যান</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - মো: আব্দুল্লাহ', 'তিনি ইউনিয়নের প্রাক্তন চেয়ারম্যান হিসেবে দীর্ঘকাল দায়িত্ব পালন করেছেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('রাজনীতিবিদ_২', 'রাজনীতিবিদের বিস্তারিত ২')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/7CB342/fff?text=Poli2');"></div>
+                        <div class="sub-name">আলী হায়দার</div>
+                        <div class="sub-info">সময়: ২০০৮-২০১৩</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - আলী হায়দার', 'ইউনিয়নের উন্নয়নে তার বিশেষ ভূমিকা রয়েছে।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('রাজনীতিবিদ_৩', 'রাজনীতিবিদের বিস্তারিত ৩')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/7CB342/fff?text=Poli3');"></div>
+                        <div class="sub-name">রেহানা বেগম</div>
+                        <div class="sub-info">পদ: সংরক্ষিত সদস্য</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - রেহানা বেগম', 'তিনি নারী উন্নয়নে কাজ করেন।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('রাজনীতিবিদ_৪', 'রাজনীতিবিদের বিস্তারিত ৪')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/7CB342/fff?text=Poli4');"></div>
+                        <div class="sub-name">করিম উদ্দিন</div>
+                        <div class="sub-info">জন্ম: ১৯৪২</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - করিম উদ্দিন', 'তিনি একজন প্রবীণ ও সম্মানিত রাজনীতিবিদ।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('রাজনীতিবিদ_৫', 'রাজনীতিবিদের বিস্তারিত ৫')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/7CB342/fff?text=Poli5');"></div>
+                        <div class="sub-name">বর্তমান চেয়ারম্যান</div>
+                        <div class="sub-info">পদ: চেয়ারম্যান</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - বর্তমান চেয়ারম্যান', 'বর্তমান চেয়ারম্যানের বিস্তারিত তথ্য।')">বিস্তারিত দেখুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person-card">
+                <div class="person-avatar">👨🏼‍💻</div>
+                <h3>ওয়েব ডেভেলপার</h3>
+                <div class="person-role">এই ওয়েব সাইট তৈরিতে যাদের অবদান</div>
+                <p>ওয়েবসাইট নির্মাতারা...</p>
+                <a href="#" class="btn" onclick="toggleSubOptions(this)">বিস্তারিত তালিকা</a>
+                <div class="sub-options-grid" style="display: none;">
+                    <div class="sub-option-card" onclick="showModal('ডেভেলপার_১', 'ওয়েব ডেভেলপারের বিস্তারিত ১')">
+                        <div class="sub-image circle" style="background-image: url('https://scontent.fdac110-1.fna.fbcdn.net/v/t39.30808-6/590636615_871299615853050_4656085393952137329_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFeb5j4sWcGtllWz9jNWJQd9_xiQgGNVEv3_GJCAY1US2RxFvh3yC___6EoWQYhxebYe5UnEFuDTyzmqZSBDA5Z&_nc_ohc=-v3On5XXKQcQ7kNvwF-G8QD&_nc_oc=AdkxiiVFkaqffQqVWDTEGK8YxqRdTVCbBO5PJiCRLSdFFHRdtHSySbBYxGQZVbRXsE8&_nc_zt=23&_nc_ht=scontent.fdac110-1.fna&_nc_gid=m0oLauw7KTAOQ40KFI2yCQ&oh=00_AfmxitKnKUyPXUNmJKIrTVYY5hOcoF0EjghTqxgkVpyKXQ&oe=693F8DC4');"></div>
+                        <div class="sub-name">ফারুক আহমেদ</div>
+                        <div class="sub-info">দায়িত্ব: ফ্রন্টএন্ড</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - ফারুক আহমেদ', 'ওয়েবসাইটের ডিজাইন ও ফ্রন্টএন্ড তৈরিতে তার অবদান।')">বিস্তারিত দেখুন</button>
+                    </div>
+                    <div class="sub-option-card" onclick="showModal('ডেভেলপার_২', 'ওয়েব ডেভেলপারের বিস্তারিত ২')">
+                        <div class="sub-image circle" style="background-image: url('https://via.placeholder.com/100/607D8B/fff?text=Dev2');"></div>
+                        <div class="sub-name">সাবিনা ইয়াসমিন</div>
+                        <div class="sub-info">দায়িত্ব: ব্যাকএন্ড</div>
+                        <button class="btn btn-small" onclick="showModal('গুণী মানুষ - সাবিনা ইয়াসমিন', 'ওয়েবসাইটের সার্ভার ও ডেটাবেস ব্যবস্থাপনার দায়িত্বে।')">বিস্তারিত দেখুন</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="history">
+        <h2 class="section-title">ইউনিয়নের ইতিহাস</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>নামের উৎপত্তি</h3>
+                <p>বালাইশিমুল নামের পিছনে রয়েছে এক সমৃদ্ধ ইতিহাস। এই এলাকায় প্রাচীনকালে বিশাল শিমুল গাছ ছিল যা এলাকার পরিচয় বহন করত।</p>
+            </div>
+            <div class="timeline-item">
+                <h3>প্রাচীন বসতি</h3>
+                <p>শতাব্দীর পর শতাব্দী ধরে এই অঞ্চলে মানুষের বসবাস। কৃষি ও নদী ছিল জীবনযাত্রার মূল ভিত্তি।</p>
+            </div>
+            <div class="timeline-item">
+                <h3>মুক্তিযুদ্ধে অবদান</h3>
+                <p>১৯৭১ সালের মহান মুক্তিযুদ্ধে বালাইশিমুলের সন্তানরা সাহসী ভূমিকা পালন করেছেন।</p>
+            </div>
+            <div class="timeline-item">
+                <h3>আধুনিক উন্নয়ন</h3>
+                <p>বর্তমানে শিক্ষা, স্বাস্থ্য, যোগাযোগ ব্যবস্থায় উল্লেখযোগ্য উন্নতি হয়েছে।</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="gallery">
+        <h2 class="section-title">ছবির গ্যালারি</h2>
+        <div class="gallery-grid">
+            
+            <div class="gallery-item" onclick="toggleSubOptions(this, event)">
+               <img src="Union image/FB_IMG_1765424645837.jpg" alt=""> 
+            </div>
+            
+            <div class="gallery-item" onclick="toggleSubOptions(this)">
+                <img src="Union image/FB_IMG_1765424689292.jpg" alt="">
+            </div>
+
+            <div class="gallery-item" onclick="toggleSubOptions(this)">
+                <img src="Union image/FB_IMG_1765424724940.jpg" alt="">
+            </div>
+
+            <div class="gallery-item" onclick="toggleSubOptions(this)">
+                <img src="Union image/FB_IMG_1765424781510.jpg" alt="">
+            </div>
+
+            <div class="gallery-item" onclick="toggleSubOptions(this)">
+                <img src="Union image/FB_IMG_1765424935334.jpg" alt="">
+            </div>
+
+            <div class="gallery-item" onclick="toggleSubOptions(this)">
+               <img src="Union image/FB_IMG_1765425154633.jpg" alt=""> 
+            </div>
+
+            <div class="gallery-item" onclick="toggleSubOptions(this)">
+               <img src="#" alt=""> 
+            </div>
+
+            <div class="gallery-item" onclick="toggleSubOptions(this)">
+                <img src="#" alt="">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2 class="section-title">যোগাযোগ করুন</h2>
+        <div class="contact-form">
+            <form onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">নাম</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">ইমেইল</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">ফোন নম্বর</label>
+                    <input type="tel" id="phone">
+                </div>
+                <div class="form-group">
+                    <label for="message">বার্তা</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">পাঠান</button>
+            </form>
+        </div>
+        <div style="margin-top: 3rem; text-align: center;">
+            <h3 style="color: var(--primary); margin-bottom: 1rem;">যোগাযোগের তথ্য</h3>
+            <p>📞 ফোন:01869107564</p>
+            <p>📞 ফোন:01615618997</p>
+            <p>📩 ইমেইল:sourovofficial83@gmail.com</p>
+            <p>📩 ইমেইল:shakilwebdeveloper48@gmail.com</p>
+            <p>🗺️ ঠিকানা: বালাইশিমুল ইউনিয়ন পরিষদ, ঢাকা বিভাগ</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="#" onclick="showSection('home')">হোম</a>
+            <a href="#" onclick="showSection('tourism')">পর্যটন</a>
+            <a href="#" onclick="showSection('people')">গুণী মানুষ</a>
+            <a href="#" onclick="showSection('contact')">যোগাযোগ</a>
+        </div>
+        <p>&copy; ২০২৪ আমাদের বলাইশিমুল। সর্বস্বত্ব সংরক্ষিত।</p>
+    </footer>
+
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalBody"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
